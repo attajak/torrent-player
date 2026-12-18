@@ -1,6 +1,8 @@
 name: Android debug build
 
 on:
+  push:
+    branches: [fix-thai-display]
   workflow_dispatch:
 
 permissions:
